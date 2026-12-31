@@ -70,4 +70,4 @@ The effective masses obtained from the two independent fits are reported separat
 **Video Tutorial:**
 Watch the following video to learn how to use EMACS.x:
 
-[How_to_Run]()
+[How_to_Run](https://zenodo.org/records/25847572/files/how_to_run.mp4?download=1)
